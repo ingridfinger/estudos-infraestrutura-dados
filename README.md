@@ -1,14 +1,14 @@
-# 🎀 Estudos de Infraestrutura e Dados
+# 🎀₊˚⊹ Estudos de Infraestrutura e Dados
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Em%20aprendizado-FFB6C1?style=for-the-badge](https://img.shields.io/badge/Status-Em%20aprendizado-FFB6C1?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Estudos-Pr%C3%A1ticos-FF9EBB?style=for-the-badge](https://img.shields.io/badge/Estudos-Pr%C3%A1ticos-FF9EBB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Aprendizado-Cont%C3%ADnuo-DDA0DD?style=for-the-badge](https://img.shields.io/badge/Aprendizado-Cont%C3%ADnuo-DDA0DD?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Em%20aprendizado-FFB6C1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Estudos-Pr%C3%A1ticos-FF9EBB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Aprendizado-Cont%C3%ADnuo-DDA0DD?style=for-the-badge" />
+</p>
 
-\<p align="center">
-&#x20; 🌷 Um espaço dedicado aos meus estudos, experimentos e descobertas sobre infraestrutura, bancos de dados e desenvolvimento de sistemas.
-\</p>
+<p align="center">
+  🌷 Um espaço dedicado aos meus estudos, experimentos e descobertas sobre infraestrutura, bancos de dados e desenvolvimento de sistemas.
+</p>
 
 ---
 
@@ -32,7 +32,16 @@ Os estudos também buscam ampliar minha compreensão sobre ambientes de desenvol
 
 ## 🛠️ Tecnologias e ferramentas
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Git-FF9EBB?style=flat&logo=git&logoColor=white](https://img.shields.io/badge/Git-FF9EBB?style=flat\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-FF9EBB?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-FF9EBB?style=flat\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Docker-FF9EBB?style=flat&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-FF9EBB?style=flat\&logo=docker\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Kubernetes-FF9EBB?style=flat&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-FF9EBB?style=flat\&logo=kubernetes\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Helm-FF9EBB?style=flat&logo=helm&logoColor=white](https://img.shields.io/badge/Helm-FF9EBB?style=flat\&logo=helm\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-FF9EBB?style=flat&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-FF9EBB?style=flat\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Apache%20Superset-FF9EBB?style=flat&logo=apachesuperset&logoColor=white](https://img.shields.io/badge/Apache%20Superset-FF9EBB?style=flat\&logo=apachesuperset\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PHP-FF9EBB?style=flat&logo=php&logoColor=white](https://img.shields.io/badge/PHP-FF9EBB?style=flat\&logo=php\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-FF9EBB?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-FF9EBB?style=flat&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-FF9EBB?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-FF9EBB?style=flat&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Helm-FF9EBB?style=flat&logo=helm&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-FF9EBB?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Superset-FF9EBB?style=flat&logo=apachesuperset&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-FF9EBB?style=flat&logo=php&logoColor=white" />
+</p>
 
 ## 📚 Organização dos estudos
 
