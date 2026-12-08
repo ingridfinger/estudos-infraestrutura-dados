@@ -88,11 +88,11 @@ Essa organização permite manter um histórico do aprendizado e consultar poste
 
 ## 📈 Progresso dos estudos
 
-| Módulo                       | Conteúdo                                                               | Situação     |
-| :--------------------------- | :--------------------------------------------------------------------- | :----------- |
-| 01 — Ambientes e segurança   | Aulas 01 e 02 concluídas; Aula 03 — Secrets e segurança de credenciais | Em andamento |
-| 02 — MySQL e bancos de dados | Fundamentos, consultas SQL e conexões                                  | A iniciar    |
-| 03 — Apache Superset         | Conexões, datasets, gráficos e dashboards                              | A iniciar    |
+| **Módulo**                   | **Conteúdo**                                                           | **Situação** |
+| ---------------------------- | ---------------------------------------------------------------------- | ------------ |
+| 01 — Ambientes e segurança   | Aulas 01, 02 e 03 concluídas                                            | Concluído    |
+| 02 — MySQL e bancos de dados | Aulas 04 a 08 concluídas; teoria e práticas documentadas                | Concluído    |
+| 03 — Apache Superset         | Aulas 01 e 02 concluídas; próximas etapas: conexões, datasets, gráficos e dashboards | Em andamento |
 | 04 — Kubernetes e Helm       | Kubernetes, configurações e Helm Charts                                | A iniciar    |
 | 05 — PHP e Adianti           | Fundamentos, estrutura de aplicações e leitura de código               | A iniciar    |
 
