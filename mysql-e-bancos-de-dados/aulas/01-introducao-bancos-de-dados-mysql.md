@@ -1,4 +1,4 @@
-# Aula 04 — Introdução a bancos de dados e MySQL 🎀
+# Aula 01 — Introdução a bancos de dados e MySQL 🎀
 
 > 🌷 Conhecendo os fundamentos dos bancos de dados relacionais e entendendo como o MySQL organiza informações.
 

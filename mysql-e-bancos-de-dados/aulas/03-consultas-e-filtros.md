@@ -1,4 +1,4 @@
-# Aula 06 — Consultas e filtros 🎀
+# Aula 03 — Consultas e filtros 🎀
 
 ## 1. Introdução
 

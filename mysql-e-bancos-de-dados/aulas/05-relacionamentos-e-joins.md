@@ -1,4 +1,4 @@
-# Aula 08 — Relacionamentos e JOIN 🎀
+# Aula 05 — Relacionamentos e JOIN 🎀
 
 ## 1. Introdução
 

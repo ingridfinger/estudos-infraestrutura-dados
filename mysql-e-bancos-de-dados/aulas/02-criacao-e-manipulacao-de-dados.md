@@ -1,4 +1,4 @@
-# Aula 05 — Criação de bancos, tabelas e manipulação de dados 🎀
+# Aula 02 — Criação de bancos, tabelas e manipulação de dados 🎀
 
 > 🌷 Aprendendo a criar bancos de dados e tabelas, definir estruturas e realizar operações de inserção, consulta, atualização e exclusão de registros utilizando MySQL.
 
