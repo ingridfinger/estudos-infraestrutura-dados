@@ -1,4 +1,4 @@
-# Prática 06 — Gráficos e Visualizações 🎀
+# 📊₊˚⊹ Prática 06 - Gráficos e Visualizações
 
 ## 1. Objetivo
 

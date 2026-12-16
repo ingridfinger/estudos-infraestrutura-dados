@@ -1,4 +1,4 @@
-# 📊₊˚⊹ Aula 08 — Filtros e Interatividade
+# 📊₊˚⊹ Aula 08 - Filtros e Interatividade
 
 ## 1. Filtros no Apache Superset
 

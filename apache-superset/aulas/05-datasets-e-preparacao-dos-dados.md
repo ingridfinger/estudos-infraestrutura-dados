@@ -1,4 +1,4 @@
-# Aula 05 — Datasets e preparação dos dados 🎀
+# 📊₊˚⊹ Aula 05 - Datasets e preparação dos dados
 
 ## 1. Introdução aos Datasets no Apache Superset
 

@@ -1,4 +1,4 @@
-# Aula 04 — SQL Lab e consultas 🎀
+# 📊₊˚⊹ Aula 04 - SQL Lab e consultas
 
 ## 1. Introdução ao SQL Lab
 

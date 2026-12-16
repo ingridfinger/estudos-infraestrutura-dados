@@ -1,4 +1,4 @@
-# Aula 02 — Prática: Instalação e configuração com Docker 🎀
+# 📊₊˚⊹ Aula 02 - Prática: Instalação e configuração com Docker
 
 ## 1. Objetivo
 

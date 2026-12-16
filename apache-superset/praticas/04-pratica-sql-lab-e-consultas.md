@@ -1,4 +1,4 @@
-# Prática 04 — SQL Lab e Consultas 🎀
+# 📊₊˚⊹ Prática 04 - SQL Lab e Consultas
 
 ## 1. Objetivo
 

@@ -1,4 +1,4 @@
-# Prática 03 — Conexões com bancos de dados 🎀
+# 📊₊˚⊹ Prática 03 - Conexões com bancos de dados
 
 ## 1. Objetivo
 

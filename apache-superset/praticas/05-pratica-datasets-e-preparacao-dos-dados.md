@@ -1,4 +1,4 @@
-# Prática 05 — Datasets e preparação dos dados 🎀
+# 📊₊˚⊹ Prática 05 - Datasets e preparação dos dados
 
 ## 1. Objetivo
 

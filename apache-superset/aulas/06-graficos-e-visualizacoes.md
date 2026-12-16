@@ -1,4 +1,4 @@
-# Aula 06 — Gráficos e visualizações 🎀
+# 📊₊˚⊹ Aula 06 - Gráficos e visualizações
 
 ## 1. Introdução às visualizações de dados
 

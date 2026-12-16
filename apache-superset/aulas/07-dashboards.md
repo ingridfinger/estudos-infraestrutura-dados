@@ -1,4 +1,4 @@
-# Aula 07 — Dashboards 🎀
+# 📊₊˚⊹ Aula 07 - Dashboards
 
 ## 1. Introdução aos Dashboards
 

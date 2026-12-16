@@ -1,4 +1,4 @@
-# Aula 02 — Instalação e configuração com Docker 🎀
+# 📊₊˚⊹ Aula 02 - Instalação e configuração com Docker
 
 ## 1. Introdução
 

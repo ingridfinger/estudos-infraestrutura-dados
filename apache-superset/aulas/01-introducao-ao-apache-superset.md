@@ -1,4 +1,4 @@
-# Aula 01 — Introdução ao Apache Superset 🎀
+# 📊₊˚⊹ Aula 01 - Introdução ao Apache Superset
 
 ## 1. O que é Apache Superset?
 

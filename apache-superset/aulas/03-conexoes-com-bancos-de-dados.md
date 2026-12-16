@@ -1,4 +1,4 @@
-# Aula 03 — Conexões com bancos de dados 🎀
+# 📊₊˚⊹ Aula 03 - Conexões com bancos de dados
 
 ## 1. Objetivos da aula
 
