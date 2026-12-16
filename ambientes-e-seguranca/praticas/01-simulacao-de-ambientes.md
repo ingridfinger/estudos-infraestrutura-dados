@@ -1,4 +1,4 @@
-# Aula 01 — Prática: Simulação de ambientes 🎀
+# 🛡️₊˚⊹ Prática 01: Simulação de ambientes
 
 > 🌷 Simulando a separação entre desenvolvimento, homologação e produção, identificando riscos de configuração e cuidados com credenciais.
 

@@ -1,4 +1,4 @@
-# Prática 03 — Simulação de Secrets no Kubernetes 🎀
+# 🛡️₊˚⊹ Prática 03 — Simulação de Secrets no Kubernetes
 
 > 🌷 Criando Secrets, utilizando credenciais como variáveis de ambiente em um Pod e verificando seu funcionamento no Kubernetes local.
 

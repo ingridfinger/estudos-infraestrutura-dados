@@ -1,4 +1,4 @@
-# Aula 02 — Variáveis de ambiente e configurações 🎀
+# 🛡️₊˚⊹ Aula 02 - Variáveis de ambiente e configurações
 
 > 🌷 Aprendendo a configurar aplicações por ambiente, utilizar arquivos `.env` e compreender como PHP e Kubernetes recebem configurações externas.
 

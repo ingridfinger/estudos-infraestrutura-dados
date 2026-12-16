@@ -1,4 +1,4 @@
-# Aula 03 — Secrets e segurança de credenciais no Kubernetes 🎀
+# 🛡️₊˚⊹ Aula 03 - Secrets e segurança de credenciais no Kubernetes
 
 > 🌷 Aprendendo a armazenar informações sensíveis e disponibilizá-las às aplicações de forma mais segura no Kubernetes.
 

@@ -1,4 +1,4 @@
-# 🐳 Prática 02 — Simulando variáveis de ambiente 🎀
+# 🛡️₊˚⊹ Prática 02 — Simulando variáveis de ambiente
 
 > 🌷 Criando configurações fictícias para diferentes ambientes e protegendo credenciais com Git.
 

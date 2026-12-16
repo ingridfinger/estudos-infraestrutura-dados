@@ -1,4 +1,4 @@
-# Aula 01 — Ambientes de desenvolvimento 🎀
+# 🛡️₊˚⊹ Aula 01 - Ambientes de desenvolvimento
 
 > 🌷 Entendendo a separação entre desenvolvimento, homologação e produção e sua importância na segurança e estabilidade dos sistemas.
 
