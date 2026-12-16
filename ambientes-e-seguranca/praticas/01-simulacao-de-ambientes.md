@@ -1,80 +1,108 @@
-# 🛡️₊˚⊹ Prática 01: Simulação de ambientes
+# 🛡️₊˚⊹ Prática 01 - Simulação de ambientes
 
 > 🌷 Simulando a separação entre desenvolvimento, homologação e produção, identificando riscos de configuração e cuidados com credenciais.
 
 ---
 
-## 🩷 1. Objetivo da prática
+## 1. Objetivo da prática
 
 Esta prática teve como objetivo reforçar os conceitos de ambientes de desenvolvimento, homologação e produção, compreendendo a importância de manter aplicações, bancos de dados e credenciais separados.
 
-Para isso, utilizamos um cenário fictício inspirado em um sistema que possui diferentes ambientes de execução.
+Por meio de um cenário fictício, foram analisadas situações relacionadas à configuração dos ambientes, aos riscos de acesso indevido e às medidas que ajudam a preservar a segurança e a integridade dos dados.
 
-## 🧩 2. Simulando os ambientes
+## 2. Cenário utilizado
 
-Imagine que estamos trabalhando em um sistema chamado Vale Renda e precisamos configurar os bancos de dados utilizados em cada ambiente.
+Imagine que estamos trabalhando em um sistema chamado **Vale Renda**, que possui diferentes ambientes de execução.
 
-A configuração esperada é:
+Cada ambiente utiliza um banco de dados próprio, de acordo com sua finalidade.
 
-| Ambiente | Banco de dados |
-| :--- | :--- |
-| DEV | `vale_renda_dev` |
-| HML | `vale_renda_hml` |
-| PRD | `vale_renda_prod` |
+| Ambiente | Banco de dados | Finalidade |
+| :--- | :--- | :--- |
+| DEV | `vale_renda_dev` | Desenvolvimento e testes iniciais. |
+| HML | `vale_renda_hml` | Validação das alterações. |
+| PRD | `vale_renda_prod` | Operação real do sistema. |
 
-Cada banco possui uma finalidade específica:
+Essa separação permite que alterações sejam desenvolvidas e testadas sem interferir diretamente nos dados utilizados pelos usuários.
 
-- **DEV:** utilizado durante o desenvolvimento e os testes iniciais.
-- **HML:** utilizado para validar as alterações antes da publicação.
-- **PRD:** utilizado na operação real do sistema.
+## 3. Identificando o ambiente correto
 
-## 💻 3. Identificando o ambiente correto
+**Situação:** uma desenvolvedora está criando uma nova funcionalidade para a tela de cadastro do sistema Vale Renda.
 
-**Situação:** uma desenvolvedora está criando uma nova funcionalidade para a tela de cadastro.
+Antes de iniciar o desenvolvimento, é necessário identificar qual ambiente deve ser utilizado.
 
-O ambiente escolhido deve ser o DEV, pois permite desenvolver e testar alterações sem interferir diretamente na aplicação utilizada pelos usuários.
+O ambiente adequado é o **DEV**, pois permite implementar funcionalidades, corrigir erros e realizar testes iniciais sem interferir diretamente na aplicação em produção.
 
-Depois de concluída, a funcionalidade pode ser encaminhada para homologação e, após a validação e aprovação, disponibilizada em produção.
+Depois de concluída, a alteração pode seguir o fluxo:
 
-## ⚠️ 4. Identificando riscos de configuração
+**DEV → HML → PRD**
 
-**Situação:** uma aplicação executada em DEV está configurada incorretamente e utiliza o banco `vale_renda_prod`.
+1. **DEV:** a funcionalidade é desenvolvida e passa pelos testes iniciais.
+2. **HML:** a equipe valida o funcionamento da alteração.
+3. **PRD:** após a aprovação, a funcionalidade é disponibilizada aos usuários.
+
+Esse processo ajuda a identificar problemas antes que as alterações cheguem ao ambiente real.
+
+## 4. Identificando riscos de configuração
+
+**Situação:** uma aplicação executada em DEV está configurada incorretamente e utiliza o banco de dados `vale_renda_prod`.
 
 Essa configuração representa um risco porque operações realizadas durante os testes podem afetar os dados reais utilizados pelo sistema.
 
 Por exemplo, uma exclusão de registros realizada durante um teste poderia atingir informações de produção.
 
-### Como evitar esse problema?
+### 4.1. Quais são os possíveis riscos?
+
+- Alteração indevida de informações reais;
+- Exclusão acidental de registros;
+- Interrupção de processos importantes;
+- Comprometimento da integridade dos dados;
+- Necessidade de recuperação de informações por meio de backups.
+
+### 4.2. Como evitar esse problema?
+
+Algumas medidas ajudam a prevenir esse tipo de situação:
 
 - Separar os bancos de dados utilizados por cada ambiente;
-- Corrigir as configurações de conexão;
-- Controlar as permissões de acesso;
+- Conferir as configurações de conexão da aplicação;
 - Utilizar credenciais específicas para cada ambiente;
+- Controlar as permissões de acesso;
+- Evitar conexões desnecessárias entre DEV e PRD;
 - Manter backups para possibilitar a recuperação de dados.
 
 Uma aplicação em DEV deve utilizar o banco `vale_renda_dev`, evitando conexões indevidas com a base de produção.
 
-## 🔐 5. Controle de permissões
+## 5. Controle de permissões
 
-Outro ponto importante é limitar os acessos aos recursos do sistema.
+Outro ponto importante é limitar o acesso aos recursos do sistema.
 
 Cada usuário deve possuir somente as permissões necessárias para realizar suas atividades.
 
 Esse conceito é conhecido como **Princípio do Menor Privilégio (Principle of Least Privilege)**.
 
-Por exemplo, um desenvolvedor que trabalha no ambiente DEV não precisa ter acesso irrestrito ao banco de produção.
+**Exemplo:**
 
-O controle de permissões ajuda a reduzir os riscos de alterações indevidas e exposição de informações.
+Um desenvolvedor que trabalha no ambiente DEV precisa acessar os recursos necessários para desenvolver e testar a aplicação.
 
-## 🔑 6. Protegendo credenciais com Secrets
+Entretanto, isso não significa que ele precise ter acesso irrestrito ao banco de produção.
 
-Durante a prática, também discutimos onde devem ser armazenadas as credenciais utilizadas pela aplicação para acessar o banco de dados.
+O controle de permissões ajuda a reduzir os riscos de:
+
+- Alterações indevidas;
+- Exclusão acidental de informações;
+- Acesso não autorizado;
+- Exposição de dados sensíveis.
+
+## 6. Protegendo credenciais com Secrets
+
+Durante a prática, também foi analisada a importância de proteger as credenciais utilizadas pela aplicação para acessar os bancos de dados.
 
 As senhas não devem ser escritas diretamente no código PHP nem armazenadas em arquivos públicos no GitHub.
 
-Uma alternativa é utilizar mecanismos seguros de gerenciamento de segredos, como os **Secrets do Kubernetes**.
+Uma alternativa é utilizar mecanismos de gerenciamento de segredos, como os **Secrets do Kubernetes**.
 
-Exemplo de organização:
+### 6.1. Separação de credenciais por ambiente
+
+Uma possível organização seria:
 
 | Ambiente | Secret |
 | :--- | :--- |
@@ -82,24 +110,38 @@ Exemplo de organização:
 | HML | `db-credentials-hml` |
 | PRD | `db-credentials-prd` |
 
-Dessa forma, cada ambiente pode utilizar suas próprias credenciais.
+Dessa forma, cada ambiente pode utilizar suas próprias credenciais, evitando o compartilhamento desnecessário de acessos.
 
-**Observação:** Secrets também precisam de controle de acesso e configurações adequadas de segurança. Sua existência, por si só, não garante proteção completa das informações.
+### 6.2. Cuidados com os Secrets
 
-## 💾 7. Backup x Ambiente de teste
+Embora os Secrets sejam recursos destinados ao gerenciamento de informações sensíveis, sua utilização também exige medidas de segurança.
+
+É importante:
+
+- Controlar quem pode consultar e modificar os Secrets;
+- Utilizar permissões adequadas;
+- Evitar publicar credenciais em manifestos YAML;
+- Configurar mecanismos de proteção para os dados armazenados;
+- Não expor senhas em logs ou mensagens de erro.
+
+A existência de um Secret, por si só, não garante proteção completa das informações.
+
+## 7. Backup x Ambiente de teste
 
 Durante a discussão, reforçamos que backup e ambiente de teste possuem finalidades diferentes.
 
 | Conceito | Finalidade |
 | :--- | :--- |
-| Backup | Permitir a recuperação de dados em caso de perda ou problema. |
+| Backup | Permitir a recuperação de dados em caso de perda ou corrupção. |
 | Ambiente de teste | Permitir experimentar alterações sem afetar a operação real. |
 
 O backup é uma proteção adicional, mas não substitui a separação dos ambientes.
 
-Também é importante lembrar que cópias de bancos de produção podem conter dados pessoais e precisam seguir as políticas de segurança do setor.
+Também é importante lembrar que cópias de bancos de produção podem conter dados pessoais e precisam seguir as políticas de segurança e proteção de dados do setor.
 
-## 📝 8. Conclusão da prática
+Quando necessário, devem ser utilizados dados fictícios ou processos adequados de anonimização e mascaramento.
+
+## 8. Conclusão da prática
 
 A simulação permitiu compreender que a separação dos ambientes envolve mais do que utilizar diferentes versões da aplicação.
 
@@ -113,7 +155,5 @@ Os principais aprendizados foram:
 - Cada ambiente deve utilizar o banco de dados correspondente.
 - Configurações incorretas podem provocar alterações em dados reais.
 - O princípio do menor privilégio limita os acessos aos recursos.
-- Secrets permitem gerenciar credenciais de maneira mais segura.
+- Secrets permitem gerenciar credenciais, mas precisam de proteção adicional.
 - Backups ajudam na recuperação de dados, mas não substituem ambientes separados.
-
----
