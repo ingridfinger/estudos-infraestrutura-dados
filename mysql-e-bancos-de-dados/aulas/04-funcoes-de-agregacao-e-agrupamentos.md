@@ -1,4 +1,4 @@
-# Aula 04 — Funções de agregação e agrupamentos 🎀
+# 🗄️₊˚⊹ Aula 04 - Funções de agregação e agrupamentos
 
 ## 1. Introdução
 

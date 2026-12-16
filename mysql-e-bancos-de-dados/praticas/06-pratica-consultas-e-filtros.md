@@ -1,4 +1,4 @@
-# Aula 06 — Prática: Consultas e filtros 🎀
+# 🗄️₊˚⊹ Aula 06 - Prática: Consultas e filtros
 
 ## 1. Objetivo da prática
 

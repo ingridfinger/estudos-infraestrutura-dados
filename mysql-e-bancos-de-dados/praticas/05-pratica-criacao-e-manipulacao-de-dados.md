@@ -1,4 +1,4 @@
-# Aula 05 — Prática: Criação de bancos, tabelas e manipulação de dados 🎀
+# 🗄️₊˚⊹ Aula 05 - Prática: Criação de bancos, tabelas e manipulação de dados
 
 ## 1. Objetivo da prática
 

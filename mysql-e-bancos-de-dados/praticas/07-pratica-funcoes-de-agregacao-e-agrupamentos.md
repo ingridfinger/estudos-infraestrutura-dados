@@ -1,4 +1,4 @@
-# Aula 07 — Prática: Funções de agregação e agrupamentos 🎀
+# 🗄️₊˚⊹ Aula 07 - Prática: Funções de agregação e agrupamentos
 
 ## 1. Objetivo da prática
 

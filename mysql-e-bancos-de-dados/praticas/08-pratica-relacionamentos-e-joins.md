@@ -1,4 +1,4 @@
-# Aula 08 — Prática: Relacionamentos e JOIN 🎀
+# 🗄️₊˚⊹ Aula 08 - Prática: Relacionamentos e JOIN
 
 ## 1. Objetivo da prática
 
