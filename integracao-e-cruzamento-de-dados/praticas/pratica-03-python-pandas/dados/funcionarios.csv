@@ -1,0 +1,11 @@
+id,nome,cargo,id_setor,salario
+1,ANA SOUZA,Analista de Dados,1,5200
+2,Mariana Costa,Desenvolvedora,2,4800
+3,LUCAS MARTINS,Analista de Dados,1,4500
+4,Camila Oliveira,Assistente,3,3200
+5,Pedro Almeida,Desenvolvedor,2,abc
+6,BEATRIZ LIMA,Assistente,3,3500
+7,Ana Souza,Analista de Dados,1,5200
+8,João Pedro,Desenvolvedor,2,4100
+9,Fernanda Alves,Analista,4,6000
+10,Rafael Santos,Desenvolvedor,2,5000

@@ -1,0 +1,10 @@
+id,nome,cargo,id_setor,salario,salario_anual,nome_setor
+1,Ana Souza,Analista De Dados,1,5200.0,62400.0,Inteligencia de Dados
+2,Mariana Costa,Desenvolvedora,2,4800.0,57600.0,Tecnologia
+3,Lucas Martins,Analista De Dados,1,4500.0,54000.0,Inteligencia de Dados
+4,Camila Oliveira,Assistente,3,3200.0,38400.0,Recursos Humanos
+5,Pedro Almeida,Desenvolvedor,2,,,Tecnologia
+6,Beatriz Lima,Assistente,3,3500.0,42000.0,Recursos Humanos
+8,João Pedro,Desenvolvedor,2,4100.0,49200.0,Tecnologia
+9,Fernanda Alves,Analista,4,6000.0,72000.0,Financeiro
+10,Rafael Santos,Desenvolvedor,2,5000.0,60000.0,Tecnologia
